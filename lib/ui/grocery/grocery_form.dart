@@ -158,7 +158,7 @@ class _GroceryFormState extends State<GroceryForm> {
               // TODO Task 2.3 : disable this button when the form is invalid
               ElevatedButton(
                 onPressed: isFormValid ? onCreate : null,
-                child: Text(widget.grocery != null ? "Save" : "Create"),
+                child: Text("Create"),
               ),
             ],
           ),
